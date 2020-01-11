@@ -1,0 +1,21 @@
+- 刷题计划
+  - 按照题目类别：https://docs.google.com/spreadsheets/d/1SbpY-04Cz8EWw3A_LBUmDEXKUMO31DBjfeMoA0dlfIA/edit#gid=1486450114
+  - 按照难易程度: 
+    - easy: https://leetcode.com/list?selectedList=xuz5c5ze
+    - medium: https://leetcode.com/list?selectedList=xuz5cfkg 
+  - 顺序：先easy, 再medium。按照题目类别，每类题目先做5-6道对这一类题涉及的知识有一定熟悉
+- 总结计划
+  - 以一种题目类别为一个基本的单位。在开始每种题目类别之前，对题目涉及的理论知识(数据结构/算法），及对应的几种变体快速回顾并掌握基本思想
+  - 每种题目类别做完后，做一个小结，总结下典型题目及对应解法，容易出bug的地方（白板编程要求一遍bug-free），并上传。
+  - 准备理论知识或者写复习总结时，可参考youtube: 
+    - 基础知识：https://www.youtube.com/results?search_query=back+to+back+swe
+    - 题目解法：https://www.youtube.com/channel/UCE35PnPX7EZi8nHSegjMn6Q/videos
+- 语言
+  - 准备面试语言为java为主，python/scala为辅
+  - 先尝试使用scala做一些题，然后主要用java
+  - 专门抽时间深入复习下java语法，以及jvm等底层的东西
+参考：
+- leetcode_career: 
+  - https://leetcode.com/discuss/career/216554/From-0-to-clearing-UberAppleAmazonLinkedInGoogle
+  - https://leetcode.com/discuss/career/454960/How-I-Train-Myself-For-Google-Internship-Interview
+  - https://leetcode.com/discuss/career/449135/How-to-effectively-use-LeetCode-to-prepare-for-interviews!!
