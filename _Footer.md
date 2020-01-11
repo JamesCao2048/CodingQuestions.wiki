@@ -1,1 +1,1 @@
-"Divide and Conquer"
+_Divide and Conquer_
